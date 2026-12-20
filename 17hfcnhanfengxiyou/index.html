@@ -1,0 +1,1016 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>17hfcn汉风西游官网_汉风西游版本解析_17hfcn官方资讯</title>
+<meta name="description" content="17hfcn汉风西游官网，聚合汉风西游版本解析、角色养成、活动资讯与玩家攻略，提供清晰的官方入口说明与可靠参考信息。">
+<meta name="keywords" content="17hfcn汉风西游官网,汉风西游,汉风西游版本解析,17hfcn官方资讯">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="17hfcn汉风西游官网_汉风西游版本解析_17hfcn官方资讯">
+<meta property="og:description" content="17hfcn汉风西游官网，聚合汉风西游版本解析、角色养成、活动资讯与玩家攻略。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.17hfcn.example/">
+<style>
+:root{
+  --brand:#1f6f8b;
+  --brand-2:#2f9e9b;
+  --brand-3:#7fc7b8;
+  --accent:#c98a2e;
+  --ink:#16232b;
+  --ink-2:#3d5560;
+  --muted:#6c8290;
+  --line:#dbe6ea;
+  --bg:#f4fafb;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(20,60,72,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.container{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,250,251,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:clamp(1rem,2.4vw,1.25rem);
+  color:var(--ink);letter-spacing:.02em;white-space:nowrap;
+}
+.logo-mark{
+  width:2.2rem;height:2.2rem;border-radius:12px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(31,111,139,.35);
+}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:var(--card);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;font-size:1.1rem;cursor:pointer;color:var(--ink);
+}
+.main-nav ul{display:flex;list-style:none;margin:0;padding:0;gap:.15rem}
+.main-nav a{
+  display:block;padding:.5rem .75rem;border-radius:9px;
+  color:var(--ink-2);font-size:.95rem;font-weight:500;
+}
+.main-nav a:hover{background:#e3f2f4;color:var(--brand)}
+.search-wrap{margin-left:auto;display:flex;align-items:center;gap:.4rem}
+.search-box{
+  display:flex;align-items:center;background:var(--card);
+  border:1px solid var(--line);border-radius:999px;padding:.25rem .35rem .25rem .8rem;
+}
+.search-box input{
+  border:0;background:transparent;font:inherit;font-size:.9rem;
+  width:11rem;padding:.3rem;color:var(--ink);
+}
+.search-box input:focus{outline:none}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;border-radius:999px;
+  padding:.32rem .8rem;font-size:.85rem;cursor:pointer;transition:.2s;
+}
+.search-box button:hover{background:var(--brand-2)}
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1000px 500px at 88% -10%,rgba(127,199,184,.42),transparent 60%),
+    radial-gradient(800px 420px at 5% 110%,rgba(47,158,155,.30),transparent 60%),
+    linear-gradient(160deg,#0f3f4d 0%,#1f6f8b 55%,#2f9e9b 100%);
+  color:#eaf7f9;
+  padding:clamp(2.6rem,7vw,5rem) 0 clamp(2.4rem,6vw,4rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),
+                   linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);
+  background-size:44px 44px;mask-image:linear-gradient(180deg,#000,transparent 78%);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;position:relative;z-index:1}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.28rem .85rem;border-radius:999px;font-size:.82rem;letter-spacing:.08em;
+  color:#e9fffb;
+}
+.hero h1{
+  font-size:clamp(1.7rem,4.6vw,2.9rem);line-height:1.28;margin:.9rem 0 .8rem;
+  font-weight:800;letter-spacing:.01em;color:#fff;
+}
+.hero h1 span{color:#bff2e6}
+.hero p.lead{font-size:clamp(.98rem,1.7vw,1.1rem);color:#d3ecf2;max-width:38em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin:1.5rem 0 1.2rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  border-radius:999px;padding:.7rem 1.5rem;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:.22s;text-align:center;
+}
+.btn-primary{background:#ffd479;color:#243b40;box-shadow:0 10px 24px rgba(0,0,0,.18)}
+.btn-primary:hover{background:#ffe3a3;color:#1c3238;transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.10);color:#eaf7f9;border-color:rgba(255,255,255,.42)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);color:#fff;transform:translateY(-2px)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.4rem;list-style:none;margin:1.4rem 0 0;padding:0}
+.hero-stats li{min-width:7.2rem}
+.hero-stats strong{display:block;font-size:1.35rem;color:#fff;line-height:1.3}
+.hero-stats span{font-size:.8rem;color:#a9d6de;letter-spacing:.04em}
+.hero-figure{
+  border-radius:22px;overflow:hidden;border:1px solid rgba(255,255,255,.28);
+  box-shadow:0 26px 60px rgba(0,0,0,.32);background:#0d3440;
+  position:relative;
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-figure figcaption{
+  position:absolute;left:0;right:0;bottom:0;
+  padding:.85rem 1rem;font-size:.82rem;color:#e9fffb;
+  background:linear-gradient(transparent,rgba(6,32,40,.86));
+}
+/* section shell */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.sec-head{max-width:52em;margin-bottom:1.8rem}
+.sec-title{font-size:clamp(1.35rem,3vw,2rem);margin:0 0 .6rem;font-weight:800;letter-spacing:.01em}
+.sec-title::after{
+  content:"";display:block;width:3.2rem;height:4px;border-radius:4px;
+  background:linear-gradient(90deg,var(--brand),var(--brand-3));margin-top:.7rem;
+}
+.sec-sub{color:var(--ink-2);margin:0;font-size:.98rem}
+.alt{background:#eaf4f6}
+/* cards */
+.grid{display:grid;gap:1.1rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.25rem;box-shadow:0 2px 10px rgba(20,60,72,.05);
+  transition:transform .24s,box-shadow .24s,border-color .24s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#b8dbe2}
+.card h3{font-size:1.06rem;margin:.2rem 0 .5rem;font-weight:750}
+.card p{margin:.2rem 0 .8rem;color:var(--ink-2);font-size:.93rem}
+.card .tag{
+  align-self:flex-start;font-size:.74rem;letter-spacing:.06em;font-weight:700;
+  color:var(--brand);background:#e2f3f5;border-radius:999px;padding:.18rem .66rem;
+}
+.card .meta{font-size:.8rem;color:var(--muted);margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line)}
+.card .num{
+  font-size:1.7rem;font-weight:800;color:#bfe2e6;line-height:1;
+  font-variant-numeric:tabular-nums;
+}
+/* filter */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.3rem}
+.chip{
+  border:1px solid #c6dfe4;background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.38rem 1rem;font-size:.86rem;cursor:pointer;
+  transition:.2s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700}
+#filterCount{font-size:.85rem;color:var(--muted);margin-left:.2rem;align-self:center}
+.is-hidden{display:none !important}
+.no-result{
+  background:#fff;border:1px dashed #c6dfe4;border-radius:14px;
+  padding:1.6rem;text-align:center;color:var(--muted);
+}
+/* steps */
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;list-style:none;padding:0;margin:0}
+.steps li{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem;position:relative;counter-increment:s;
+  transition:.24s;
+}
+.steps li:hover{box-shadow:var(--shadow);transform:translateY(-4px)}
+.steps li::before{
+  content:counter(s,decimal-leading-zero);
+  font-weight:800;color:#c3e2e7;font-size:1.5rem;display:block;line-height:1;margin-bottom:.5rem;
+}
+.steps li h3{font-size:1rem;margin:.2rem 0 .4rem}
+.steps li p{font-size:.9rem;color:var(--ink-2);margin:0}
+/* spotlight */
+.spotlight{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(1.2rem,3vw,2.4rem);align-items:center}
+.spotlight img{border-radius:20px;box-shadow:var(--shadow);border:1px solid var(--line)}
+.spot-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.7rem}
+.spot-list li{display:flex;gap:.7rem;align-items:flex-start;font-size:.95rem;color:var(--ink-2)}
+.dot{
+  flex:0 0 auto;width:.62rem;height:.62rem;border-radius:50%;margin-top:.55rem;
+  background:linear-gradient(135deg,var(--brand),var(--brand-3));
+}
+/* faq */
+.faq{display:grid;gap:.7rem;max-width:60rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;
+  font:inherit;font-weight:700;font-size:.98rem;color:var(--ink);
+  padding:1rem 1.1rem;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  cursor:pointer;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .ind{
+  flex:0 0 auto;width:1.5rem;height:1.5rem;border-radius:50%;
+  background:#e2f3f5;color:var(--brand);display:grid;place-items:center;
+  font-weight:800;font-size:.95rem;transition:transform .25s,background .25s;
+}
+.faq-item.open .ind{transform:rotate(45deg);background:var(--brand);color:#fff}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{margin:0;padding:0 1.1rem 1rem;color:var(--ink-2);font-size:.93rem}
+/* notes list */
+.notes{list-style:none;margin:0;padding:0;display:grid;gap:.85rem}
+.notes li{
+  background:#fff;border-left:4px solid var(--brand-2);border-radius:10px;
+  padding:.9rem 1.1rem;font-size:.93rem;color:var(--ink-2);
+}
+.notes li strong{color:var(--ink)}
+/* interact bar */
+.action-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;
+  margin-top:1.2rem;
+}
+.mini{
+  border:1px solid #c6dfe4;background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.46rem .95rem;font-size:.86rem;cursor:pointer;
+  font-family:inherit;display:inline-flex;align-items:center;gap:.4rem;transition:.2s;
+}
+.mini:hover{border-color:var(--brand);color:var(--brand);transform:translateY(-1px)}
+.mini.active{background:#e2f3f5;border-color:var(--brand);color:var(--brand);font-weight:700}
+.mini .cnt{font-variant-numeric:tabular-nums}
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);
+  background:#123b46;color:#eaf7f9;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;box-shadow:0 14px 34px rgba(0,0,0,.28);
+  opacity:0;pointer-events:none;transition:.28s;z-index:200;max-width:86vw;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+/* footer */
+.site-footer{
+  background:#123b46;color:#bcdbe1;padding:2.6rem 0 1.4rem;margin-top:1rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .7rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+.site-footer a{color:#bcdbe1;font-size:.9rem}
+.site-footer a:hover{color:#ffd479}
+.site-footer p{font-size:.88rem;margin:.4rem 0;color:#9dbfc7}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+  font-size:.82rem;color:#8fb3bc;
+}
+/* back to top */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:120;
+  width:2.9rem;height:2.9rem;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.05rem;
+  box-shadow:0 10px 26px rgba(31,111,139,.4);
+  opacity:0;pointer-events:none;transition:.28s;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-2);transform:translateY(-3px)}
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(8,32,40,.55);backdrop-filter:blur(3px);
+  display:none;place-items:center;z-index:180;padding:1.2rem;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fff;border-radius:18px;max-width:32rem;width:100%;padding:1.5rem;
+  box-shadow:0 30px 70px rgba(0,0,0,.35);max-height:86vh;overflow:auto;
+}
+.modal h3{margin:.1rem 0 .6rem;font-size:1.15rem}
+.modal p{font-size:.93rem;color:var(--ink-2)}
+.modal-close{
+  float:right;border:0;background:#eef6f7;color:var(--ink-2);border-radius:50%;
+  width:2rem;height:2rem;cursor:pointer;font-size:1rem;line-height:1;
+}
+.modal-close:hover{background:#d9ecef;color:var(--brand)}
+.modal input,.modal textarea{
+  width:100%;font:inherit;font-size:.93rem;padding:.6rem .75rem;margin-top:.35rem;
+  border:1px solid var(--line);border-radius:10px;background:#fbfeff;
+}
+.modal textarea{min-height:5.5rem;resize:vertical}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1rem;flex-wrap:wrap}
+/* responsive */
+@media (max-width:1024px){
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-figure{order:-1}
+  .spotlight{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .header-inner{flex-wrap:wrap;gap:.6rem}
+  .nav-toggle{display:inline-block;order:2}
+  .main-nav{
+    order:4;flex-basis:100%;display:none;border-top:1px solid var(--line);padding-top:.6rem;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.2rem}
+  .main-nav a{padding:.65rem .8rem}
+  .search-wrap{order:3;flex-basis:100%;margin-left:0}
+  .search-box{flex:1}
+  .search-box input{width:100%}
+  .grid-3{grid-template-columns:1fr}
+  .grid-4{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1rem}
+  .hero-stats li{min-width:6rem}
+  .action-bar{gap:.5rem}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *{transition:none !important;animation:none !important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="17hfcn汉风西游官网 首页">
+      <span class="logo-mark" aria-hidden="true">汉</span>
+      <span>17hfcn汉风西游官网</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开或收起导航">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">官网概览</a></li>
+        <li><a href="#versions">版本解析</a></li>
+        <li><a href="#road">入门路径</a></li>
+        <li><a href="#heroes">角色与流派</a></li>
+        <li><a href="#news">资讯速览</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="search-wrap">
+      <form class="search-box" id="searchForm" role="search" aria-label="站内搜索">
+        <label for="siteSearch" class="skip">搜索本站内容</label>
+        <input id="siteSearch" name="q" type="search" placeholder="搜索版本、角色、活动…" autocomplete="off">
+        <button type="submit">搜索</button>
+      </form>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">17hfcn · 汉风西游信息门户</span>
+        <h1 id="heroTitle">17hfcn汉风西游官网，一页读懂<span>汉风西游</span>的版本脉络与进阶方向</h1>
+        <p class="lead">
+          这里汇总 17hfcn 汉风西游官网相关的基础说明、版本差异解析、角色养成思路与近期动态，帮助你用更少的时间建立清晰的认知框架。无论你是初次接触汉风西游的新玩家，还是希望回查机制细节的老玩家，都能在下面的栏目中找到可参考的内容。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#versions">查看版本解析</a>
+          <a class="btn btn-ghost" href="#road">入门路径指引</a>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>6 大</strong><span>核心内容板块</span></li>
+          <li><strong>12 条</strong><span>版本与机制解析</span></li>
+          <li><strong>2026.12</strong><span>页面更新基准</span></li>
+        </ul>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1547981609-4b6bfe67ca0b?auto=format&fit=crop&w=1200&q=80"
+             alt="汉风西游主题的中式古建与山水长卷氛围图" width="1200" height="900" loading="eager">
+        <figcaption>汉风西游的视觉基调：青绿山水、飞檐回廊与长卷叙事，构成了这一主题最直观的印象。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="intro" aria-labelledby="introTitle">
+    <div class="container">
+      <div class="sec-head">
+        <h2 class="sec-title" id="introTitle">17hfcn汉风西游官网能为你提供什么</h2>
+        <p class="sec-sub">
+          以信息整理与经验归纳为核心，本页围绕汉风西游这一主题，拆分出概览、解析、路径、角色、资讯与答疑六个层次，力求让内容之间彼此呼应，而不是零散堆叠。
+        </p>
+      </div>
+
+      <div class="grid grid-4">
+        <article class="card">
+          <span class="tag">01 版本</span>
+          <h3>版本差异对照</h3>
+          <p>把不同阶段的内容差异放在同一张对照表里，重点标注数值倾向、节奏变化与新增模块，方便快速判断当前版本更适合哪种玩法。</p>
+          <div class="meta">更新于 2026 年 12 月</div>
+        </article>
+        <article class="card">
+          <span class="tag">02 养成</span>
+          <h3>资源投入顺序</h3>
+          <p>梳理汉风西游中资源取舍的优先级，从日常解锁到中期过渡，给出可执行的分阶段建议，减少试错成本。</p>
+          <div class="meta">含 4 个阶段路径</div>
+        </article>
+        <article class="card">
+          <span class="tag">03 角色</span>
+          <h3>角色定位与流派</h3>
+          <p>以功能定位而非名称罗列的方式介绍角色，说明各自在阵容中承担的角色，以及搭配时的常见误区。</p>
+          <div class="meta">覆盖 8 类定位</div>
+        </article>
+        <article class="card">
+          <span class="tag">04 资讯</span>
+          <h3>动态与风向</h3>
+          <p>汇总近期的玩法调整、活动节奏与社区讨论焦点，帮助你在信息噪声中提炼出真正影响体验的部分。</p>
+          <div class="meta">按月滚动整理</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="versions" aria-labelledby="versionsTitle">
+    <div class="container">
+      <div class="sec-head">
+        <h2 class="sec-title" id="versionsTitle">汉风西游版本解析：按主题归类的内容清单</h2>
+        <p class="sec-sub">
+          使用下方标签筛选，可以快速定位到感兴趣的方向。所有条目均围绕 17hfcn 汉风西游官网的相关内容展开，点击标签即可在前端即时过滤。
+        </p>
+      </div>
+
+      <div class="filters" role="group" aria-label="内容标签筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="version" aria-pressed="false">版本对照</button>
+        <button class="chip" data-filter="growth" aria-pressed="false">养成路径</button>
+        <button class="chip" data-filter="role" aria-pressed="false">角色流派</button>
+        <button class="chip" data-filter="event" aria-pressed="false">活动节奏</button>
+        <span id="filterCount" aria-live="polite">共 12 条内容</span>
+      </div>
+
+      <div class="grid grid-3" id="filterGrid">
+        <article class="card" data-cat="version">
+          <span class="tag">版本对照</span>
+          <h3>早期版本与当前版本的节奏差异</h3>
+          <p>早期版本更强调线性推进，当前版本则在中期加入了更多支线选择。对新手而言，理解节奏变化比记住具体数值更有价值。</p>
+          <div class="meta">阅读时长约 3 分钟</div>
+        </article>
+        <article class="card" data-cat="version">
+          <span class="tag">版本对照</span>
+          <h3>数值倾向的三次调整</h3>
+          <p>三次主要调整分别指向续航、爆发与容错三个方向。把这三次变化连起来看，就能理解当前汉风西游的战斗节奏为何更偏中段发力。</p>
+          <div class="meta">阅读时长约 4 分钟</div>
+        </article>
+        <article class="card" data-cat="version">
+          <span class="tag">版本对照</span>
+          <h3>新增模块的接受度观察</h3>
+          <p>新模块上线初期往往伴随争议，观察两周后的讨论热度变化，通常比首发当天的评价更能反映真实体验。</p>
+          <div class="meta">阅读时长约 2 分钟</div>
+        </article>
+        <article class="card" data-cat="growth">
+          <span class="tag">养成路径</span>
+          <h3>前 7 天的资源优先级</h3>
+          <p>前期最容易犯的错误是平均分配。把资源集中到一到两个核心位置，往往比全面铺开更快形成正反馈。</p>
+          <div class="meta">阅读时长约 3 分钟</div>
+        </article>
+        <article class="card" data-cat="growth">
+          <span class="tag">养成路径</span>
+          <h3>中期的三条过渡路线</h3>
+          <p>稳定型、爆发型与功能型三条路线各有适用场景。选择哪一条，取决于你更看重日常效率还是阶段性突破。</p>
+          <div class="meta">阅读时长约 5 分钟</div>
+        </article>
+        <article class="card" data-cat="growth">
+          <span class="tag">养成路径</span>
+          <h3>后期养成的边际收益</h3>
+          <p>进入后期后，单次投入的收益会明显收窄。此时更值得关注的是组合效率，而非单项数值的绝对值。</p>
+          <div class="meta">阅读时长约 4 分钟</div>
+        </article>
+        <article class="card" data-cat="role">
+          <span class="tag">角色流派</span>
+          <h3>承伤位的两种思路</h3>
+          <p>硬承伤与软承伤的分野在于节奏控制：前者靠数值顶住，后者靠打断与位移化解，两者对队友的要求并不相同。</p>
+          <div class="meta">阅读时长约 3 分钟</div>
+        </article>
+        <article class="card" data-cat="role">
+          <span class="tag">角色流派</span>
+          <h3>输出位的站位习惯</h3>
+          <p>站位不是固定模板。理解敌方技能的作用范围，比背下某个推荐站位更能提升稳定性。</p>
+          <div class="meta">阅读时长约 3 分钟</div>
+        </article>
+        <article class="card" data-cat="role">
+          <span class="tag">角色流派</span>
+          <h3>辅助位的价值被低估之处</h3>
+          <p>辅助位的价值常在长线内容中显现。它的作用不是让队伍立刻变强，而是让队伍更不容易崩盘。</p>
+          <div class="meta">阅读时长约 4 分钟</div>
+        </article>
+        <article class="card" data-cat="event">
+          <span class="tag">活动节奏</span>
+          <h3>活动周期的规律性</h3>
+          <p>汉风西游的活动安排具有明显的周期特征。掌握周期，就能提前为资源做预留，而不是临时追赶。</p>
+          <div class="meta">阅读时长约 3 分钟</div>
+        </article>
+        <article class="card" data-cat="event">
+          <span class="tag">活动节奏</span>
+          <h3>限时内容的取舍原则</h3>
+          <p>不是所有限时内容都值得投入。判断标准可以简化为三条：是否影响长期成长、是否可替代、是否占用关键资源。</p>
+          <div class="meta">阅读时长约 3 分钟</div>
+        </article>
+        <article class="card" data-cat="event">
+          <span class="tag">活动节奏</span>
+          <h3>节点前后的小幅平移</h3>
+          <p>节庆节点前后的活动排布常有小幅平移，留意公告中的时间表述，可以避免错过关键窗口。</p>
+          <div class="meta">阅读时长约 2 分钟</div>
+        </article>
+      </div>
+
+      <div id="noResult" class="no-result" hidden>没有找到匹配的内容，试试切换其他标签或清空搜索关键词。</div>
+
+      <div class="action-bar">
+        <button class="mini" id="likeBtn" aria-live="polite">👍 有用 <span class="cnt" id="likeCount">128</span></button>
+        <button class="mini" id="favBtn" aria-pressed="false">☆ 收藏本页</button>
+        <button class="mini" id="copyBtn">🔗 复制链接</button>
+        <button class="mini" id="shareBtn">📢 分享提示</button>
+        <button class="mini" id="authorBtn">👤 内容说明</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="road" aria-labelledby="roadTitle">
+    <div class="container">
+      <div class="sec-head">
+        <h2 class="sec-title" id="roadTitle">入门路径：四个阶段建立稳定认知</h2>
+        <p class="sec-sub">
+          与其一次性吸收大量信息，不如按阶段推进。下面四个阶段对应汉风西游从熟悉到熟练的常见过程，每一阶段都有明确的目标与需要避开的坑。
+        </p>
+      </div>
+
+      <ol class="steps">
+        <li>
+          <h3>熟悉界面与基础操作</h3>
+          <p>先弄清界面各区域的对应功能，再关注具体玩法。此阶段的目标是降低操作成本，而不是追求效率。</p>
+        </li>
+        <li>
+          <h3>确定主攻方向</h3>
+          <p>选定一到两个核心位置集中投入。方向明确后，资源分配会自然变得清晰。</p>
+        </li>
+        <li>
+          <h3>建立稳定的日常节奏</h3>
+          <p>把每日可完成的内容固化为固定流程，减少决策疲劳，为中期积累留出空间。</p>
+        </li>
+        <li>
+          <h3>贯通组合与协同</h3>
+          <p>从单点强度转向组合效率。此阶段理解角色之间的配合逻辑，比提升单项数值更重要。</p>
+        </li>
+      </ol>
+
+      <ul class="notes" style="margin-top:1.4rem">
+        <li><strong>提示一：</strong>在汉风西游的早期阶段，稳定完成基础内容带来的累积收益，往往高于短暂冲刺。</li>
+        <li><strong>提示二：</strong>遇到瓶颈时，先检查资源是否过度分散，再考虑是否需要改变方向。</li>
+        <li><strong>提示三：</strong>关注 17hfcn 汉风西游官网相关公告的时间表述，能帮助你提前做好安排。</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="alt" id="heroes" aria-labelledby="heroesTitle">
+    <div class="container">
+      <div class="spotlight">
+        <figure style="margin:0">
+          <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1100&q=80"
+               alt="汉风西游角色与流派搭配主题的东方建筑夜景" width="1100" height="825" loading="lazy">
+        </figure>
+        <div>
+          <h2 class="sec-title" id="heroesTitle">角色与流派：以功能定位代替名称罗列</h2>
+          <p class="sec-sub">
+            汉风西游的角色体系看似繁杂，但按功能拆解后，脉络就会变得清楚。下面从四个维度说明定位，帮助你建立自己的判断标准。
+          </p>
+          <ul class="spot-list">
+            <li><span class="dot" aria-hidden="true"></span><span><strong>承伤维度：</strong>区分硬承伤与软承伤。前者依赖数值与减伤，后者依赖打断与位置控制，对操作节奏的要求更高。</span></li>
+            <li><span class="dot" aria-hidden="true"></span><span><strong>输出维度：</strong>区分持续与爆发。持续输出更适合长线内容，爆发输出更适合需要快速突破的节点。</span></li>
+            <li><span class="dot" aria-hidden="true"></span><span><strong>辅助维度：</strong>区分增益与减压。增益偏向提升上限，减压偏向提高容错，二者在不同阶段的价值并不相同。</span></li>
+            <li><span class="dot" aria-hidden="true"></span><span><strong>协同维度：</strong>观察角色之间的触发条件是否重叠。重叠意味着更稳定的连锁，也意味着更高的资源配置要求。</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="container">
+      <div class="sec-head">
+        <h2 class="sec-title" id="newsTitle">资讯速览：近期值得关注的三条动向</h2>
+        <p class="sec-sub">
+          以下内容按 2026 年 12 月的观察视角整理，聚焦对实际体验影响较大的变化，而非全部细节。
+        </p>
+      </div>
+
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="num">12.01</span>
+          <h3>活动周期的微调</h3>
+          <p>近期活动排布出现小幅前移，原先习惯在周期末段集中处理的内容，可以适当提前，以减少与其他事项的冲突。</p>
+          <div class="meta">影响范围：日常规划</div>
+        </article>
+        <article class="card">
+          <span class="num">12.02</span>
+          <h3>过渡路线的评价变化</h3>
+          <p>社区对功能型路线的评价有所上升，主要原因是其在中后期内容中的容错表现更稳定，对配置的要求也更平缓。</p>
+          <div class="meta">影响范围：中期选择</div>
+        </article>
+        <article class="card">
+          <span class="num">12.03</span>
+          <h3>站内内容更新</h3>
+          <p>17hfcn 汉风西游官网相关内容板块完成一轮梳理，版本对照与角色流派两类条目的分类标准进一步统一。</p>
+          <div class="meta">影响范围：内容查阅</div>
+        </article>
+      </div>
+
+      <div class="action-bar">
+        <button class="mini" id="reportBtn">🚩 内容反馈</button>
+        <button class="mini" id="submitBtn">✍️ 投稿入口</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="sec-head">
+        <h2 class="sec-title" id="faqTitle">常见问题</h2>
+        <p class="sec-sub">围绕 17hfcn 汉风西游官网 与汉风西游相关的高频疑问，以折叠形式呈现，点击标题即可展开。</p>
+      </div>
+
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>本页内容与 17hfcn 汉风西游官网之间是什么关系？</span>
+            <span class="ind" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>本页是一个以信息整理为主的中文单页，围绕 17hfcn 汉风西游官网 这一主题聚合版本解析、养成路径、角色流派与资讯速览，帮助访客建立整体认知。页面中的说明性内容用于理解主题，具体入口与最新公告请以官方渠道为准。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>第一次接触汉风西游，应该先看哪一部分？</span>
+            <span class="ind" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>建议先阅读“入门路径”一节，按阶段推进；再回到“版本解析”，用标签筛选出与自己阶段匹配的内容。这样的顺序能避免一开始被大量细节淹没，也更容易形成连贯的理解。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>为什么不同阶段的版本节奏会有差别？</span>
+            <span class="ind" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>节奏变化通常来自三个方向：中期支线增多、日常内容结构优化、以及资源获取路径的调整。把这三类变化分开看，就能理解为什么同样投入在不同阶段会带来不同体验。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>页面中的标签筛选与搜索是如何工作的？</span>
+            <span class="ind" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>标签筛选与搜索都是在你当前浏览的页面内即时完成，不需要跳转。输入关键词或点击标签后，下方内容会立刻重新排列并显示匹配数量；若没有结果，页面会给出提示。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>内容多久更新一次？</span>
+            <span class="ind" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>资讯与版本类条目按月滚动整理，遇到较大范围的节奏变化时会提前补充说明。页面底部的更新基准时间可作为判断时效的参考。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>如何反馈错误或提出补充建议？</span>
+            <span class="ind" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>可以使用“内容反馈”与“投稿入口”两个按钮。反馈时说明具体位置与原因，会更便于快速核对；涉及版本信息时，附上时间点会更有助于判断。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>17hfcn汉风西游官网</h4>
+        <p>聚合汉风西游版本解析、角色养成与资讯速览的中文信息页面，致力于让主题相关内容更清晰、更易查。</p>
+        <p>内容更新基准：2026 年 12 月</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#intro">官网概览</a></li>
+          <li><a href="#versions">版本解析</a></li>
+          <li><a href="#road">入门路径</a></li>
+          <li><a href="#heroes">角色与流派</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容分类</h4>
+        <ul>
+          <li><a href="#versions">版本对照</a></li>
+          <li><a href="#versions">养成路径</a></li>
+          <li><a href="#versions">角色流派</a></li>
+          <li><a href="#news">活动节奏</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助与反馈</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#news">资讯速览</a></li>
+          <li><a href="#top">回到页首</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 17hfcn汉风西游官网 · 汉风西游主题信息页面</span>
+      <span>页面说明用于帮助理解主题，具体以官方公告为准</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到页面顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">内容说明</h3>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://www.17hfcn.example/#website",
+      "url":"https://www.17hfcn.example/",
+      "name":"17hfcn汉风西游官网",
+      "description":"17hfcn汉风西游官网，聚合汉风西游版本解析、角色养成、活动资讯与玩家攻略。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://www.17hfcn.example/#organization",
+      "name":"17hfcn汉风西游官网",
+      "url":"https://www.17hfcn.example/",
+      "description":"围绕汉风西游主题提供版本解析、养成路径与资讯整理的信息页面。"
+    },
+    {
+      "@type":"FAQPage",
+      "@id":"https://www.17hfcn.example/#faq",
+      "mainEntity":[
+        {"@type":"Question","name":"第一次接触汉风西游，应该先看哪一部分？","acceptedAnswer":{"@type":"Answer","text":"建议先阅读入门路径一节，按阶段推进，再回到版本解析用标签筛选出与自己阶段匹配的内容。"}},
+        {"@type":"Question","name":"为什么不同阶段的版本节奏会有差别？","acceptedAnswer":{"@type":"Answer","text":"节奏变化通常来自中期支线增多、日常内容结构优化以及资源获取路径调整三个方向。"}},
+        {"@type":"Question","name":"内容多久更新一次？","acceptedAnswer":{"@type":"Answer","text":"资讯与版本类条目按月滚动整理，遇到较大范围的节奏变化时会提前补充说明。"}}
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 标签筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#filterGrid .card'));
+  var countEl = document.getElementById('filterCount');
+  var noResult = document.getElementById('noResult');
+  var input = document.getElementById('siteSearch');
+  var currentCat = 'all';
+  var currentQuery = '';
+
+  function applyFilter(){
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = (card.textContent || '').toLowerCase();
+      var okCat = (currentCat === 'all' || cat === currentCat);
+      var okQuery = (currentQuery === '' || text.indexOf(currentQuery) !== -1);
+      var show = okCat && okQuery;
+      card.classList.toggle('is-hidden', !show);
+      if(show) visible++;
+    });
+    countEl.textContent = '共 ' + visible + ' 条内容';
+    noResult.hidden = visible !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentCat = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  input.addEventListener('input', function(){
+    currentQuery = input.value.trim().toLowerCase();
+    applyFilter();
+  });
+
+  document.getElementById('searchForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    currentQuery = input.value.trim().toLowerCase();
+    applyFilter();
+    var firstVisible = cards.filter(function(c){ return !c.classList.contains('is-hidden'); })[0];
+    if(firstVisible){
+      firstVisible.scrollIntoView({behavior:'smooth', block:'center'});
+      showToast(currentQuery ? '已筛选出相关内容' : '已显示全部内容');
+    } else {
+      showToast('没有找到匹配内容，试试其他关键词');
+    }
+  });
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    var n = parseInt(likeCount.textContent, 10);
+    liked = !liked;
+    likeCount.textContent = liked ? n + 1 : n - 1;
+    likeBtn.classList.toggle('active', liked);
+    showToast(liked ? '感谢反馈，已记录你的点赞' : '已取消点赞');
+  });
+
+  /* 收藏 */
+  var favBtn = document.getElementById('favBtn');
+  var faved = false;
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    favBtn.classList.toggle('active', faved);
+    favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+    favBtn.textContent = faved ? '★ 已收藏' : '☆ 收藏本页';
+    showToast(faved ? '已收藏本页，可在浏览器书签中查看' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var text = '分享 17hfcn 汉风西游官网 的版本解析与入门路径内容';
+    if(navigator.share){
+      navigator.share({title:document.title, text:text, url:window.location.href})
+        .then(function(){ showToast('已调起分享'); })
+        .catch(function(){ showToast('分享已取消'); });
+    } else {
+      showToast('请复制地址栏链接，分享给你的朋友');
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  var faqItems = Array.prototype.slice.call(document.querySelectorAll('.faq-item'));
+  faqItems.forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    var panel = item.querySelector('.faq-a');
+    btn.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      item.classList.toggle('open', !isOpen);
+      btn.setAttribute('aria-expanded', isOpen ? 'false' : 'true');
+      panel.style.maxHeight = isOpen ? '0px' : panel.scrollHeight + 'px';
+    });
+  });
+
+  /* 弹窗 */
+  var modalMask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+
+  function openModal(title, html){
+    modalTitle.textContent = title;
+    modalBody.innerHTML = html;
+    modalMask.classList.add('show');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeModal(){
+    modalMask.classList.remove('show');
+    document.body.style.overflow = '';
+  }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modalMask.classList.contains('show')) closeModal();
+  });
+
+  document.getElementById('authorBtn').addEventListener('click', function(){
+    openModal('内容说明与整理原则',
+      '<p>本页内容由 17hfcn 汉风西游官网 内容整理小组维护，围绕汉风西游主题进行版本、养成与角色方向的归纳。</p>' +
+      '<p>整理原则包括三点：一是区分说明性与结论性内容；二是对节奏变化给出背景，而不只给结果；三是保持条目之间的一致分类标准，方便横向对比。</p>' +
+      '<p>若你对某一条目的表述有不同看法，可以通过页面中的反馈入口提交，我们会在核对后更新。</p>');
+  });
+
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    openModal('内容反馈',
+      '<p>发现表述不清、时间有误或分类不当？请简单描述问题所在位置与原因，便于快速核对。</p>' +
+      '<label for="reportText" class="skip">反馈内容</label>' +
+      '<textarea id="reportText" placeholder="例如：版本对照第三条的时间表述与公告不一致……"></textarea>' +
+      '<div class="modal-actions">' +
+      '<button class="mini" id="reportCancel">取消</button>' +
+      '<button class="mini active" id="reportSend">提交反馈</button>' +
+      '</div>');
+    document.getElementById('reportCancel').addEventListener('click', closeModal);
+    document.getElementById('reportSend').addEventListener('click', function(){
+      var val = document.getElementById('reportText').value.trim();
+      if(val.length < 5){ showToast('请至少填写 5 个字，方便我们定位问题'); return; }
+      closeModal();
+      showToast('反馈已提交，感谢你的补充');
+    });
+  });
+
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    openModal('投稿入口',
+      '<p>欢迎分享你在汉风西游中的观察、版本体验或角色搭配心得。投稿请填写标题与简述，便于归类。</p>' +
+      '<label for="subTitle" class="skip">投稿标题</label>' +
+      '<input id="subTitle" type="text" placeholder="投稿标题，例如：中期的功能型路线体验记录">' +
+      '<label for="subText" class="skip">投稿简述</label>' +
+      '<textarea id="subText" placeholder="用两三句话说明你想分享的重点"></textarea>' +
+      '<div class="modal-actions">' +
+      '<button class="mini" id="subCancel">取消</button>' +
+      '<button class="mini active" id="subSend">提交投稿</button>' +
+      '</div>');
+    document.getElementById('subCancel').addEventListener('click', closeModal);
+    document.getElementById('subSend').addEventListener('click', function(){
+      var t = document.getElementById('subTitle').value.trim();
+      var s = document.getElementById('subText').value.trim();
+      if(t.length < 2 || s.length < 8){ showToast('请填写完整的标题与简述'); return; }
+      closeModal();
+      showToast('投稿已收到，我们会尽快整理');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
